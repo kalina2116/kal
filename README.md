@@ -4,6 +4,8 @@
 | Mahlet Mengistu | 160812 |
 | Mikiyas Tesfaye | 160941 |
 | Tigist Ashagr | 161220 |
+| Ermiyas Degu | 160496 |
+| Ermiyas Mehari | 160495 |
 
 # Text to Voice Chatbot (Python)
 
